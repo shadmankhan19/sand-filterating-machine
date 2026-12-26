@@ -1,8 +1,8 @@
-# Soil Filtration Machine
+# Sand Filtration Machine
 
 ## About the Project
 
-Our project is a Soil Filtration Machine. It is designed to separate fine soil or sand from bigger particles like stones, small roots, and soil lumps.
+Our project is a sand Filtration Machine. It is designed to separate fine soil or sand from bigger particles like stones, small roots, and soil lumps.
 
 The main idea is simple: instead of sieving soil by hand, we use a wire-mesh screen and a moving mechanism to help separate the materials.
 
